@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Harshini186/python/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Harshini186/python/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/Harshini186/python/tree/master/0242-valid-anagram) |
 ## Trie
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Harshini186/python/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Harshini186/python/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Harshini186/python/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Harshini186/python/tree/master/0268-missing-number) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Harshini186/python/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/Harshini186/python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshini186/python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Harshini186/python/tree/master/0268-missing-number) |
