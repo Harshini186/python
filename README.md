@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Harshini186/python/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Harshini186/python/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Harshini186/python/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Harshini186/python/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Harshini186/python/tree/master/0168-excel-sheet-column-title) |
 | [0268-missing-number](https://github.com/Harshini186/python/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Harshini186/python/tree/master/0342-power-of-four) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Harshini186/python/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/Harshini186/python/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harshini186/python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Bit Manipulation
@@ -220,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harshini186/python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Harshini186/python/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
