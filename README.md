@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0228-summary-ranges](https://github.com/Harshini186/python/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/Harshini186/python/tree/master/0268-missing-number) |
 | [0303-range-sum-query-immutable](https://github.com/Harshini186/python/tree/master/0303-range-sum-query-immutable) |
+| [0349-intersection-of-two-arrays](https://github.com/Harshini186/python/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshini186/python/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harshini186/python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0860-lemonade-change](https://github.com/Harshini186/python/tree/master/0860-lemonade-change) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Harshini186/python/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harshini186/python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/Harshini186/python/tree/master/0088-merge-sorted-array) |
+| [0349-intersection-of-two-arrays](https://github.com/Harshini186/python/tree/master/0349-intersection-of-two-arrays) |
 ## Database
 |  |
 | ------- |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Harshini186/python/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Harshini186/python/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Harshini186/python/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Harshini186/python/tree/master/0349-intersection-of-two-arrays) |
 ## Math
 |  |
 | ------- |
@@ -133,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Harshini186/python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshini186/python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Harshini186/python/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Harshini186/python/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harshini186/python/tree/master/0628-maximum-product-of-three-numbers) |
 ## Divide and Conquer
 |  |
@@ -169,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Harshini186/python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshini186/python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Harshini186/python/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Harshini186/python/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshini186/python/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Depth-First Search
 |  |
