@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Harshini186/python/tree/master/0021-merge-two-sorted-lists) |
 | [0342-power-of-four](https://github.com/Harshini186/python/tree/master/0342-power-of-four) |
 ## String Matching
 |  |
@@ -236,4 +237,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Harshini186/python/tree/master/0070-climbing-stairs) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Harshini186/python/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
